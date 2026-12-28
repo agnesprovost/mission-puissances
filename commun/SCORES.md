@@ -39,3 +39,19 @@ node stats/stats.test.cjs
 ```
 
 Essai navigateur effectué : choix et verrouillage des deux boutons, première réponse fausse puis correcte, bilan initial distinct du résultat après essais, et colonne/courbe du tableau de bord. Safari iOS reste à vérifier sur appareil réel. Aucune modification du déploiement GitHub Pages : la PR est publiée après sa fusion dans `develop`.
+
+## Bilan parent par technique
+
+Dans une séance notée, ouvrir « Bilan parent par technique » à la fin ou dans Ma progression, dans la colonne des essais. Seules les questions affichées et associées à une technique sont regroupées. Le score global garde le nombre de questions prévu. Les anciennes séances sans technique restent lisibles.
+
+« À vérifier » signale une question avec erreur, « À retravailler » au moins deux questions avec erreur de la même technique pendant cette séance. Une réponse mal écrite peut aussi compter comme erreur. Chaque question compte une seule fois dans cette catégorie. Les aides et les questions non terminées sont indiquées séparément et peuvent se recouper. Le nombre de nouveaux essais correspond aux tentatives comptées après la première. Les étapes intermédiaires reconnues comme équivalentes dans les ateliers ne sont pas des tentatives supplémentaires.
+
+Les indications portent sur cette séance uniquement. Avant de conclure à une difficulté durable, proposer quelques questions de la même technique au même niveau. Les données restent dans le navigateur, avec export et import depuis Ma progression.
+
+## Temps et activité par période
+
+Dans Ma progression, le volet Bilan parent est fermé au chargement. Il fonctionne indépendamment des filtres des graphiques. Il reste accessible aux utilisateurs du navigateur. Les repères ne figurent ni pendant les exercices ni dans les résultats immédiats.
+
+Les semaines vont du lundi au dimanche et les mois sont calendaires, selon la date locale de fin de séance. Chaque exercice affiché reçoit sa durée en millisecondes dans attemptDetails.ms. Le compteur de recherche cesse à la réussite, au passage ou à la fin de la séance. La durée totale de séance continue pendant la relecture. Les anciennes données sans durée individuelle restent exploitables pour les totaux de séance.
+
+Les repères indicatifs en secondes sont définis dans commun/bilan.js. Ils ne sont pas étalonnés sur une population scolaire. La comparaison par technique prend la médiane des réussites au premier essai sans aide, à partir de trois observations dans la même mission au même niveau. Une pause écran allumé peut allonger les temps. Pour comparer une évolution, garder la même technique et le même niveau d’une période à l’autre.
